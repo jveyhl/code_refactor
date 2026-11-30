@@ -141,6 +141,8 @@ content-item h2 class */
     text-align: center;
 }
 
+/* The footer heading is an h4 so the page's heading levels stay in order (h1, h2, h3, h4). The browser's default h4 size is 16px, the same as the paragraph text, so the size is set here to keep the heading larger. */
+
 .footer h4 {
     font-size: 20px;
 }
